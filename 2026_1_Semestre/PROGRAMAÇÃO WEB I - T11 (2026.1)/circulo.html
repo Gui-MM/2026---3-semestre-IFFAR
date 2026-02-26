@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Exercício 2 - Círculo</title>
+</head>
+<body>
+
+<canvas id="canvas2" width="400" height="200" style="border:1px solid #000;"></canvas>
+
+<script>
+var canvas = document.getElementById("canvas2");
+var ctx = canvas.getContext("2d");
+
+ctx.beginPath();
+ctx.arc(200, 100, 50, 0, 2*Math.PI);
+ctx.fillStyle = "red";
+ctx.fill();
+</script>
+
+</body>
+</html>
